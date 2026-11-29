@@ -740,7 +740,6 @@ PRODUCT_PACKAGES += \
     ConnMO \
     DCMO \
     DMService \
-    DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationAiAiPrebuiltPixel2022 \
     DiagMon \
     EuiccGoogle \
@@ -788,6 +787,11 @@ PRODUCT_PACKAGES += \
     vendor.google.edgetpu_app_service@1.0-service \
     android.hardware.boot-service.default_recovery-pixel \
     android.hardware.health-service.gs201_recovery
+
+ifneq ($(BLISS_BUILD_VARIANT),gapps)
+PRODUCT_PACKAGES += \
+    DeviceIntelligenceNetworkPrebuiltAstrea
+endif
 
 PRODUCT_PACKAGES += \
     product_priv-app_DMService_lib_arm_libdmengine_so \
